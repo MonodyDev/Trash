@@ -1,0 +1,7 @@
+{
+    "uuid": "Trash@n0va",
+    "name": "Trash",
+    "description": "Control the trash from the panel",
+    "icon": "user-trash",
+    "max-instances": -1
+}
